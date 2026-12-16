@@ -175,13 +175,13 @@ subprojects {
                 .toSortedSet()
             val expectedThinModules = sortedSetOf(
                 cqengineCoordinate,
-                "com.esotericsoftware:kryo:5.6.2",
+                "com.esotericsoftware:kryo:5.7.1",
                 "com.esotericsoftware:minlog:1.3.1",
                 "com.esotericsoftware:reflectasm:1.11.9",
                 "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
                 "org.antlr:antlr4-runtime:4.13.2",
                 "org.javassist:javassist:3.32.0-GA",
-                "org.objenesis:objenesis:3.4",
+                "org.objenesis:objenesis:3.6",
                 "org.xerial:sqlite-jdbc:3.55.0.0",
             )
             check(modules == expectedThinModules) {

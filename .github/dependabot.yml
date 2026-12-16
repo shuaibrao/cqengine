@@ -12,7 +12,7 @@ updates:
     labels:
       - dependencies
     ignore:
-      # Pinned to match kryo:5.6.2's runtime dependency version; build.gradle.kts enforces the exact coordinate.
+      # Pinned to match kryo:5.7.1's runtime dependency version; build.gradle.kts enforces the exact coordinate.
       - dependency-name: org.objenesis:objenesis
     groups:
       gradle-plugins:

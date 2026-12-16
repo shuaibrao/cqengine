@@ -69,8 +69,8 @@ shading never relicensed them.
 ANTLR Runtime 4.13.2 is BSD-3-Clause. Its complete notice and licence text is
 packaged at `META-INF/THIRD-PARTY-LICENSES/antlr4-runtime-4.13.2.txt`.
 
-Kryo 5.6.2 is BSD-3-Clause. Its complete notice and licence text is packaged
-at `META-INF/THIRD-PARTY-LICENSES/kryo-5.6.2.txt`.
+Kryo 5.7.1 is BSD-3-Clause. Its complete notice and licence text is packaged
+at `META-INF/THIRD-PARTY-LICENSES/kryo-5.7.1.txt`.
 
 ReflectASM 1.11.9 is BSD-3-Clause. Its complete notice and licence text is
 packaged at `META-INF/THIRD-PARTY-LICENSES/reflectasm-1.11.9.txt`.
@@ -82,7 +82,7 @@ Concurrent Trees 2.6.1 is Apache License 2.0. Javassist 3.32.0-GA permits
 distribution under its Apache License 2.0 option. The complete Apache License
 2.0 text is packaged at `META-INF/LICENSE.txt`.
 
-Objenesis 3.4 is Apache License 2.0. Its upstream `META-INF/LICENSE` and
+Objenesis 3.6 is Apache License 2.0. Its upstream `META-INF/LICENSE` and
 `META-INF/NOTICE` resources are retained in the `all` artifact.
 
 SQLite JDBC 3.55.0.0 is Apache License 2.0 and includes code derived from the

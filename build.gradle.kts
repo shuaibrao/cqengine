@@ -1487,7 +1487,7 @@ abstract class VerifyPublishedJars : DefaultTask() {
             "META-INF/LICENSE.txt",
             "META-INF/THIRD-PARTY-NOTICES",
             "META-INF/THIRD-PARTY-LICENSES/antlr4-runtime-4.13.2.txt",
-            "META-INF/THIRD-PARTY-LICENSES/kryo-5.6.2.txt",
+            "META-INF/THIRD-PARTY-LICENSES/kryo-5.7.1.txt",
             "META-INF/THIRD-PARTY-LICENSES/minlog-1.3.1.txt",
             "META-INF/THIRD-PARTY-LICENSES/reflectasm-1.11.9.txt",
         )
@@ -4501,7 +4501,7 @@ abstract class VerifyLocalPublication : DefaultTask() {
             PomDependency("org.antlr", "antlr4-runtime", "4.13.2", "compile"),
             PomDependency("com.googlecode.concurrent-trees", "concurrent-trees", "2.6.1", "compile"),
             PomDependency("org.javassist", "javassist", "3.32.0-GA", "compile"),
-            PomDependency("com.esotericsoftware", "kryo", "5.6.2", "compile"),
+            PomDependency("com.esotericsoftware", "kryo", "5.7.1", "compile"),
             PomDependency("org.xerial", "sqlite-jdbc", "3.55.0.0", "compile"),
         )
         private val EXPECTED_THIN_MANIFEST_ATTRIBUTES = setOf(
@@ -5943,47 +5943,47 @@ tasks.named("checkLicense") {
 data class OsvScannerAsset(val name: String, val size: Long, val sha256: String)
 
 val expectedRuntimeCoordinates = listOf(
-    "com.esotericsoftware:kryo:5.6.2",
+    "com.esotericsoftware:kryo:5.7.1",
     "com.esotericsoftware:minlog:1.3.1",
     "com.esotericsoftware:reflectasm:1.11.9",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
     "org.javassist:javassist:3.32.0-GA",
-    "org.objenesis:objenesis:3.4",
+    "org.objenesis:objenesis:3.6",
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedDirectRuntimeDependencyCoordinates = listOf(
-    "com.esotericsoftware:kryo:5.6.2",
+    "com.esotericsoftware:kryo:5.7.1",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
     "org.javassist:javassist:3.32.0-GA",
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedRuntimeDependencyEdges = listOf(
-    "com.esotericsoftware:kryo:5.6.2 -> com.esotericsoftware:minlog:1.3.1",
-    "com.esotericsoftware:kryo:5.6.2 -> com.esotericsoftware:reflectasm:1.11.9",
-    "com.esotericsoftware:kryo:5.6.2 -> org.objenesis:objenesis:3.4",
+    "com.esotericsoftware:kryo:5.7.1 -> com.esotericsoftware:minlog:1.3.1",
+    "com.esotericsoftware:kryo:5.7.1 -> com.esotericsoftware:reflectasm:1.11.9",
+    "com.esotericsoftware:kryo:5.7.1 -> org.objenesis:objenesis:3.6",
 )
 
 val expectedRuntimeArtifactNameByCoordinate = linkedMapOf(
-    "com.esotericsoftware:kryo:5.6.2" to "kryo-5.6.2.jar",
+    "com.esotericsoftware:kryo:5.7.1" to "kryo-5.7.1.jar",
     "com.esotericsoftware:minlog:1.3.1" to "minlog-1.3.1.jar",
     "com.esotericsoftware:reflectasm:1.11.9" to "reflectasm-1.11.9.jar",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "concurrent-trees-2.6.1.jar",
     "org.antlr:antlr4-runtime:4.13.2" to "antlr4-runtime-4.13.2.jar",
     "org.javassist:javassist:3.32.0-GA" to "javassist-3.32.0-GA.jar",
-    "org.objenesis:objenesis:3.4" to "objenesis-3.4.jar",
+    "org.objenesis:objenesis:3.6" to "objenesis-3.6.jar",
     "org.xerial:sqlite-jdbc:3.55.0.0" to "sqlite-jdbc-3.55.0.0.jar",
 )
 val expectedDependencyCheckArtifactNames = expectedRuntimeArtifactNameByCoordinate.values.toList()
 val expectedRuntimeLicenseIdsByCoordinate = linkedMapOf(
-    "com.esotericsoftware:kryo:5.6.2" to "BSD-3-Clause",
+    "com.esotericsoftware:kryo:5.7.1" to "BSD-3-Clause",
     "com.esotericsoftware:minlog:1.3.1" to "BSD-3-Clause",
     "com.esotericsoftware:reflectasm:1.11.9" to "BSD-3-Clause",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "Apache-2.0",
     "org.antlr:antlr4-runtime:4.13.2" to "BSD-3-Clause",
     "org.javassist:javassist:3.32.0-GA" to "Apache-2.0,LGPL-2.1-only,MPL-1.1",
-    "org.objenesis:objenesis:3.4" to "Apache-2.0",
+    "org.objenesis:objenesis:3.6" to "Apache-2.0",
     "org.xerial:sqlite-jdbc:3.55.0.0" to "Apache-2.0",
 )
 
@@ -6077,7 +6077,7 @@ val generatedReleaseEvidenceDirectory = layout.buildDirectory.dir("generated-rel
 val stagedReleaseEvidenceDirectory = layout.buildDirectory.dir("local-release-evidence/publishable")
 val reviewedThirdPartyLicenseNames = listOf(
     "antlr4-runtime-4.13.2.txt",
-    "kryo-5.6.2.txt",
+    "kryo-5.7.1.txt",
     "minlog-1.3.1.txt",
     "reflectasm-1.11.9.txt",
 )
@@ -6260,7 +6260,7 @@ val verifySourceAndLegalProvenance by tasks.registering(VerifySourceAndLegalProv
             "LICENSE.txt",
             "THIRD-PARTY-NOTICES",
             "third-party-licenses/antlr4-runtime-4.13.2.txt",
-            "third-party-licenses/kryo-5.6.2.txt",
+            "third-party-licenses/kryo-5.7.1.txt",
             "third-party-licenses/minlog-1.3.1.txt",
             "third-party-licenses/reflectasm-1.11.9.txt",
         ),

@@ -101,7 +101,7 @@ object store instead of being assigned by assumption.
 
 ## Kryo serialization
 
-CQEngine uses Kryo 5.6.2 with reference tracking enabled. CQEngine's serializers for `Arrays.asList` and the
+CQEngine uses Kryo 5.7.1 with reference tracking enabled. CQEngine's serializers for `Arrays.asList` and the
 `Collections.unmodifiable*` and `Collections.synchronized*` wrapper families use public JDK APIs and require no module
 openings on Java 21 or Java 25. Existing Kryo 5.0.0-RC1 object blobs and an indexed SQLite database produced by the
 historical CQEngine stack are part of the compatibility corpus.

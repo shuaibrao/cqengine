@@ -56,7 +56,10 @@
          </trusted-key>
          <trusted-key id="2B34821418CF19CF1F2A8352953E02E4F573B46F" group="jakarta.platform"/>
          <trusted-key id="2BCBDD0F23EA1CAFCC11D4860374CF2E8DD1BDFD" group="^org[.]sonatype($|([.].*))" regex="true"/>
-         <trusted-key id="2C1708EA05ADF6966C32D6454A1BAC7F1E3B89B3" group="nl.jqno.equalsverifier" name="equalsverifier" version="4.5"/>
+         <trusted-key id="2C1708EA05ADF6966C32D6454A1BAC7F1E3B89B3">
+            <trusting group="nl.jqno.equalsverifier" name="equalsverifier" version="4.5"/>
+            <trusting group="nl.jqno.equalsverifier" name="equalsverifier" version="4.5.2"/>
+         </trusted-key>
          <trusted-key id="2D2F3E7BAB60EDC51AEB4531419A28E3A649A40B" group="com.kichik.pecoff4j" name="pecoff4j" version="0.4.1"/>
          <trusted-key id="2DB4F1EF0FA761ECC4EA935C86FDC7E2A11262CB">
             <trusting group="commons-codec" name="commons-codec" version="1.20.0"/>
