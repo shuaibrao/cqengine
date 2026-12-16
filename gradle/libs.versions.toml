@@ -1,6 +1,6 @@
 [versions]
 antlr = "4.13.2"
-bnd = "7.3.0"
+bnd = "7.5.0"
 byteBuddy = { strictly = "1.18.5" }
 concurrentTrees = "2.6.1"
 cyclonedx = "3.6.1"
