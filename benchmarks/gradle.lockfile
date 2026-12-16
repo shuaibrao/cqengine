@@ -16,5 +16,5 @@ org.openjdk.jmh:jmh-generator-asm:1.37=jmh,jmhCompileClasspath,jmhRuntimeClasspa
 org.openjdk.jmh:jmh-generator-bytecode:1.37=jmh,jmhCompileClasspath,jmhRuntimeClasspath
 org.openjdk.jmh:jmh-generator-reflection:1.37=jmh,jmhCompileClasspath,jmhRuntimeClasspath
 org.ow2.asm:asm:9.0=jmh,jmhCompileClasspath,jmhRuntimeClasspath
-org.xerial:sqlite-jdbc:3.53.2.1=jmh,jmhCompileClasspath,jmhRuntimeClasspath
+org.xerial:sqlite-jdbc:3.55.0.0=jmh,jmhCompileClasspath,jmhRuntimeClasspath
 empty=annotationProcessor,compileClasspath,jmhAnnotationProcessor,runtimeClasspath,testAnnotationProcessor,testCompileClasspath,testRuntimeClasspath

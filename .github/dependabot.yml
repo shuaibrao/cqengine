@@ -11,6 +11,16 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - dependencies
+    ignore:
+      # Pinned to match kryo:5.6.2's runtime dependency version; build.gradle.kts enforces the exact coordinate.
+      - dependency-name: org.objenesis:objenesis
+    groups:
+      gradle-plugins:
+        patterns:
+          - "com.github.spotbugs*"
+          - "com.github.jk1.dependency-license-report*"
+          - "org.cyclonedx.bom*"
+          - "org.owasp.dependencycheck*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -21,3 +31,10 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - dependencies
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
+      gradle-actions:
+        patterns:
+          - "gradle/actions*"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<verification-metadata xmlns="https://schema.gradle.org/dependency-verification" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://schema.gradle.org/dependency-verification https://schema.gradle.org/dependency-verification/dependency-verification-1.3.xsd">
+<verification-metadata xmlns="https://schema.gradle.org/dependency-verification" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://schema.gradle.org/dependency-verification https://schema.gradle.org/dependency-verification/dependency-verification-1.4.xsd">
    <configuration>
       <verify-metadata>true</verify-metadata>
       <verify-signatures>true</verify-signatures>
@@ -18,6 +18,7 @@
          <ignored-key id="8611CD28F472E006" reason="Key couldn't be downloaded from any key server"/>
          <ignored-key id="991EFB94DB91127D" reason="Key couldn't be downloaded from any key server"/>
          <ignored-key id="C7CA19B7B620D787" reason="Key couldn't be downloaded from any key server"/>
+         <ignored-key id="E0130A3ED5A2079E" reason="Key couldn't be downloaded from any key server"/>
       </ignored-keys>
       <trusted-keys>
          <trusted-key id="0181A4828FA27B6BE6F1F5A68611CD28F472E006">
@@ -69,11 +70,15 @@
             <trusting group="org.codehaus.plexus"/>
             <trusting group="org.codehaus.plexus" name="plexus-xml" version="4.1.1"/>
          </trusted-key>
+         <trusted-key id="33C4D7C209080D60CA2CDDBC5AF2C7818C7B0958" group="org.webjars.npm" name="stupid-table-plugin" version="1.1.3"/>
          <trusted-key id="34441E504A937F43EB0DAEF96A65176A0FB1CD0B" group="org.apache.groovy" name="groovy-bom" version="4.0.27"/>
          <trusted-key id="3690C240CE51B4670D30AD1C38EE757D69184620" group="org.tukaani" name="xz" version="1.9"/>
          <trusted-key id="3F05DDA9F317301E927136D417A27CE7A60FF5F0" group="io.opentelemetry" name="opentelemetry-bom" version="1.49.0"/>
          <trusted-key id="41A1A08C62FCA78B79D3081164A16FAAEC16A4BE" group="org.apache.commons" name="commons-math3" version="3.6.1"/>
-         <trusted-key id="41CD49B4EF5876F9E9F691DABAC30622339994C4" group="org.jspecify" name="jspecify" version="1.0.0"/>
+         <trusted-key id="41CD49B4EF5876F9E9F691DABAC30622339994C4">
+            <trusting group="org.jspecify" name="jspecify" version="1.0.0"/>
+            <trusting group="org.jspecify" name="jspecify" version="1.0.1"/>
+         </trusted-key>
          <trusted-key id="44FBDBBC1A00FE414F1C1873586654072EAD6677" group="org.sonatype.oss" name="oss-parent" version="9"/>
          <trusted-key id="45B1912987CB9DFA6A0D9693067091F1549B293F" group="org.semver4j" name="semver4j" version="5.8.0"/>
          <trusted-key id="475F3B8E59E6E63AA78067482C7B12F2A511E325" group="org.slf4j"/>
@@ -141,9 +146,15 @@
          </trusted-key>
          <trusted-key id="AA70C7C433D501636392EC02153E7A3C2B4E5118" group="org.eclipse.ee4j" name="project"/>
          <trusted-key id="AC955DB96DD5FDBA632AAE6CD04F7B941B8A039F" group="biz.aQute.bnd"/>
-         <trusted-key id="AEB1E1AEC035C66FA39589D13EFC46EE83C40224" group="com.networknt" name="json-schema-validator" version="1.5.9"/>
+         <trusted-key id="AEB1E1AEC035C66FA39589D13EFC46EE83C40224">
+            <trusting group="com.networknt" name="json-schema-validator" version="1.5.9"/>
+            <trusting group="com.networknt" name="json-schema-validator" version="2.0.8"/>
+         </trusted-key>
          <trusted-key id="B18679A17A21DE79FF9DE8B0636D10E7975B6E6F" group="com.ethlo.time" name="itu" version="1.14.0"/>
-         <trusted-key id="B41089A2DA79B0FA5810252872385FF0AF338D52" group="joda-time" name="joda-time" version="2.14.2"/>
+         <trusted-key id="B41089A2DA79B0FA5810252872385FF0AF338D52">
+            <trusting group="joda-time" name="joda-time" version="2.14.2"/>
+            <trusting group="joda-time" name="joda-time" version="2.15.1"/>
+         </trusted-key>
          <trusted-key id="BDB5FA4FE719D787FB3D3197F6D4A1D411E9D1AE">
             <trusting group="com.google.guava"/>
             <trusting group="com.google.j2objc" name="j2objc-annotations" version="3.0.0"/>
@@ -151,22 +162,28 @@
          <trusted-key id="C1CBA75EC9BD0BAF8061935459E05CE618187ED4">
             <trusting group="org.xerial" name="sqlite-jdbc" version="3.53.2.0"/>
             <trusting group="org.xerial" name="sqlite-jdbc" version="3.53.2.1"/>
+            <trusting group="org.xerial" name="sqlite-jdbc" version="3.55.0.0"/>
          </trusted-key>
          <trusted-key id="C3259D20DAEC4ACE6D57CC83340B090F727518D8" group="com.google.j2objc" name="j2objc-annotations" version="3.1"/>
          <trusted-key id="C59362A11366D431E292AA32075DEF3EF14F0793" group="com.moandjiezana.toml" name="toml4j" version="0.7.2"/>
          <trusted-key id="C7BE5BCC9FEC15518CFDA882B0F3710FA64900E7" group="com.google.code.gson"/>
          <trusted-key id="CAFE8E040FD28E7873171932BBE1070F76B97956" group="org.eclipse.packager"/>
          <trusted-key id="CB3190CA7842439E57F3712E44CE7BF2825EA2CD" group="com.ibm.icu" name="icu4j" version="72.1"/>
+         <trusted-key id="CE4439C1BEF3DA83B1832F9DBEFEEF227A98B809" group="org.apache.velocity"/>
          <trusted-key id="CF6FCDD747FD9C32304B180B58BD11D32974088F" group="com.h2database" name="h2" version="2.4.240"/>
          <trusted-key id="CFC10B69382CBCF5387E51484ECE492B63E38ACF">
             <trusting group="com.h3xstream.findsecbugs"/>
             <trusting group="com.h3xstream.retirejs"/>
          </trusted-key>
+         <trusted-key id="D09CCACA34B6BCB1A98068DD739D53C0A4CF0287" group="com.h2database" name="h2" version="2.5.252"/>
          <trusted-key id="D54A395B5CF3F86EB45F6E426B1B008864323B92" group="org.antlr"/>
          <trusted-key id="D5F46BC0B86AF5DC56DF58F05E975CB00C643DBF" group="com.google.inject"/>
          <trusted-key id="D790F72EA8FD39551012B62DCF9F3090CE4CB752" group="org.abego.treelayout" name="org.abego.treelayout.core" version="1.0.3"/>
          <trusted-key id="D878D4A823EAE731B729D1A8D2151178A123C97F" group="^com[.]github[.]spotbugs($|([.].*))" regex="true"/>
-         <trusted-key id="DC61AE5DFD409C64F592AC1A6FD54E1F311B47E9" group="org.cyclonedx" name="cyclonedx-core-java" version="11.0.1"/>
+         <trusted-key id="DC61AE5DFD409C64F592AC1A6FD54E1F311B47E9">
+            <trusting group="org.cyclonedx" name="cyclonedx-core-java" version="11.0.1"/>
+            <trusting group="org.cyclonedx" name="cyclonedx-core-java" version="13.4.0"/>
+         </trusted-key>
          <trusted-key id="E4EDD17FF6346F018F6FC7F34871433C7653D10C" group="net.gpedro.integrations.slack" name="slack-webhook" version="1.4.0"/>
          <trusted-key id="E5C3B1929191DF06136CCB2B164779204E106A76">
             <trusting group="org.javassist" name="javassist" version="3.30.2-GA"/>
@@ -175,13 +192,23 @@
          <trusted-key id="E85AED155021AF8A6C6B7A4A7C7D8456294423BA" group="org.objenesis"/>
          <trusted-key id="EAFC1F3B2FCED6AFD046C7D5734AEF3D43509290" group="org.osgi"/>
          <trusted-key id="EE0CA873074092F806F59B65D364ABAA39A47320" group="com.google.errorprone"/>
-         <trusted-key id="F3184BCD55F4D016E30D4C9BF42E87F9665015C9" group="org.jsoup" name="jsoup" version="1.22.2"/>
+         <trusted-key id="F3184BCD55F4D016E30D4C9BF42E87F9665015C9">
+            <trusting group="org.jsoup" name="jsoup" version="1.22.2"/>
+            <trusting group="org.jsoup" name="jsoup" version="1.24.1"/>
+         </trusted-key>
          <trusted-key id="F3D15B8FF9902805DE4BE6B18DC6F3D0ABDBD017" group="org.codehaus.plexus" name="plexus-sec-dispatcher" version="2.0"/>
+         <trusted-key id="FA77DCFEF2EE6EB2DEBEDD2C012579464D01C06A">
+            <trusting group="org.apache"/>
+            <trusting group="org.codehaus.plexus" name="plexus" version="8"/>
+         </trusted-key>
          <trusted-key id="FA7929F83AD44C4590F6CC6815C71C0A4E0B8EDD">
             <trusting group="net.java.dev.jna" name="jna" version="5.8.0"/>
             <trusting group="net.java.dev.jna" name="jna-platform" version="5.8.0"/>
          </trusted-key>
-         <trusted-key id="FB35C8D02B4724DADA23DE0AFD116C1969FCCFF3" group="org.json" name="json" version="20251224"/>
+         <trusted-key id="FB35C8D02B4724DADA23DE0AFD116C1969FCCFF3">
+            <trusting group="org.json" name="json" version="20251224"/>
+            <trusting group="org.json" name="json" version="20260814"/>
+         </trusted-key>
          <trusted-key id="FC411CD3CB7DCB0ABC9801058118B3BCDB1A5000" group="jakarta.xml.bind"/>
          <trusted-key id="FF6E2C001948C5F2F38B0CC385911F425EC61B51">
             <trusting group="org.apiguardian" name="apiguardian-api" version="1.1.2"/>
@@ -497,9 +524,22 @@
             <sha256 value="395a5ecec3f97a9f3d4341b29e717ce25d0c09c88327e345ef433f9a83cf2d45" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
+      <component group="com.github.jk1" name="gradle-license-report" version="3.1.6">
+         <artifact name="gradle-license-report-3.1.6.jar">
+            <sha256 value="50071223bedf3179f4e967645ba6a7f6e8c2cee65194ecb817d0000cf29ce81e" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="gradle-license-report-3.1.6.module">
+            <sha256 value="4ba3d575dd8632fa89e6a613fd8e3bff8dc4059a93f83688c09b2d4317967925" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
       <component group="com.github.jk1.dependency-license-report" name="com.github.jk1.dependency-license-report.gradle.plugin" version="3.1.4">
          <artifact name="com.github.jk1.dependency-license-report.gradle.plugin-3.1.4.pom">
             <sha256 value="20ff153259f1d746d71d9d2251594406ed9cb8fdac1f72064844887d54706737" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.github.jk1.dependency-license-report" name="com.github.jk1.dependency-license-report.gradle.plugin" version="3.1.6">
+         <artifact name="com.github.jk1.dependency-license-report.gradle.plugin-3.1.6.pom">
+            <sha256 value="5982210dd585fa679c2602a05befdee648ce82a55e5d989bbbefb6582cdf21f8" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
       <component group="com.github.package-url" name="packageurl-java" version="1.5.0">
@@ -521,6 +561,11 @@
       <component group="com.github.siom79.japicmp" name="japicmp-base" version="0.26.1">
          <artifact name="japicmp-base-0.26.1.pom">
             <sha256 value="3709df5a071c674657e23aeeab343c96ce112ce6f8aab70a31d884a3c0706de1" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="com.github.spotbugs" name="com.github.spotbugs.gradle.plugin" version="6.5.15">
+         <artifact name="com.github.spotbugs.gradle.plugin-6.5.15.pom">
+            <sha256 value="186c3169efbeb50284f9e9bfd4d2ee2376bec09fb13f178f920052f9c425cefd" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
       <component group="com.github.spotbugs" name="com.github.spotbugs.gradle.plugin" version="6.5.8">
@@ -898,12 +943,25 @@
             <sha256 value="90582425adc1f40b41362dafb95173931225acaa5e79620d5e6bd52f646292ba" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
+      <component group="commons-codec" name="commons-codec" version="1.17.1">
+         <artifact name="commons-codec-1.17.1.pom">
+            <pgp value="2DB4F1EF0FA761ECC4EA935C86FDC7E2A11262CB"/>
+         </artifact>
+      </component>
       <component group="commons-codec" name="commons-codec" version="1.22.0">
          <artifact name="commons-codec-1.22.0.jar">
             <sha256 value="d164fe79f262c32d9b18a0b5b2d317d1c27653d5e98fd2b998c24bf901c72ce4" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
          </artifact>
          <artifact name="commons-codec-1.22.0.pom">
             <sha256 value="d9a565d978faa69d2b1195fb1ec27e60f29e7feb09afb85adac78f280068f8fe" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="commons-codec" name="commons-codec" version="1.22.1">
+         <artifact name="commons-codec-1.22.1.jar">
+            <sha256 value="78a5d732fbd715e2d10bd7150d2f8030bae57267f8aacc5c88f642cb6c2e5d3f" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-codec-1.22.1.pom">
+            <sha256 value="4cfc5aa20112d131c6949f80bb1e8adce39ffea9a5a935b4c9a37b7c9aab1c91" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
          </artifact>
       </component>
       <component group="commons-io" name="commons-io" version="2.21.0">
@@ -928,6 +986,14 @@
          </artifact>
          <artifact name="commons-validator-1.10.1.pom">
             <sha256 value="fd5cd57e0c3b02630df10667f475d2d08e3611b329c86051d5b169de94ace65b" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="commons-validator" name="commons-validator" version="1.11.0">
+         <artifact name="commons-validator-1.11.0.jar">
+            <sha256 value="b7e1dcdc60d581de82934f4600e25af9ad9366730af1704ddcbf459e4dcc85e5" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-validator-1.11.0.pom">
+            <sha256 value="fb18fd076063f9c1c6ff35d4c9228d03bc34dfd56f088c281a0e26f0063fcbdf" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
          </artifact>
       </component>
       <component group="de.javakaffee" name="kryo-serializers" version="0.45">
@@ -958,6 +1024,11 @@
          <artifact name="netty-bom-4.2.12.Final.pom">
             <pgp value="0D35D3F60078655126908E8AF3D1600878E85A3D"/>
             <sha256 value="4b1eac8791c931a33d9e2fb8c083432552cf87469db419b7d2434178e34f070c" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="io.netty" name="netty-bom" version="4.2.19.Final">
+         <artifact name="netty-bom-4.2.19.Final.pom">
+            <pgp value="0D35D3F60078655126908E8AF3D1600878E85A3D"/>
          </artifact>
       </component>
       <component group="io.opentelemetry" name="opentelemetry-bom" version="1.49.0">
@@ -1321,6 +1392,14 @@
             <sha256 value="c700f998e1d7a6a5c0aef1d4ceeb6bac7d1702dd6d6eda73a17d67f5d6f2467d" origin="Generated by Gradle"/>
          </artifact>
       </component>
+      <component group="org.apache.commons" name="commons-collections4" version="4.6.0">
+         <artifact name="commons-collections4-4.6.0.jar">
+            <sha256 value="4e0d0896bac5356cead277bac0283f09813e14417e3e84e0c86b573b54d218a3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-collections4-4.6.0.pom">
+            <sha256 value="94e5772ea3c7ba80f7c345a6950cc7a4015463f08a2a7be82e8ce8584c3978c3" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
       <component group="org.apache.commons" name="commons-compress" version="1.27.1">
          <artifact name="commons-compress-1.27.1.jar">
             <sha256 value="293d80f54b536b74095dcd7ea3cf0a29bbfc3402519281332495f4420d370d16" origin="Generated by Gradle"/>
@@ -1363,12 +1442,30 @@
             <sha256 value="7ca83b2709c1e7a9e03b576cd41422190379489a80866e542f8c8b955411a2aa" origin="Generated by Gradle"/>
          </artifact>
       </component>
+      <component group="org.apache.commons" name="commons-lang3" version="3.22.0">
+         <artifact name="commons-lang3-3.22.0.jar">
+            <sha256 value="2ea88052c8662bf51874f4159467ba24b040b22dfd54d2596e11936896c76192" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="commons-lang3-3.22.0.pom">
+            <sha256 value="f2d1b011aa010af1b40c7c7ac3067914ca101f13da7f9cf6fc6771c8a9e82518" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
       <component group="org.apache.commons" name="commons-math3" version="3.6.1">
          <artifact name="commons-math3-3.6.1.jar">
             <sha256 value="1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308" origin="Generated by Gradle"/>
          </artifact>
          <artifact name="commons-math3-3.6.1.pom">
             <sha256 value="fad72336ea7d7dd06da103144e3740db508fa4b17d9c54d7847737edc24a7e60" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-parent" version="103">
+         <artifact name="commons-parent-103.pom">
+            <sha256 value="07407815f3c1441a078e16e5dde2deaf652a3dbdfbf2eba3b563d561210794bf" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
+      <component group="org.apache.commons" name="commons-parent" version="107">
+         <artifact name="commons-parent-107.pom">
+            <sha256 value="3b38ba6b152b096162e883b3f10ef1c40a8f37cf9d9392a34cab8fd580a98ffa" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
          </artifact>
       </component>
       <component group="org.apache.commons" name="commons-parent" version="39">
@@ -1945,6 +2042,14 @@
             <sha256 value="92c20482c05782eec05b9c0db1b2ed615160147e52c179c3e080538103e26239" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
+      <component group="org.cyclonedx" name="cyclonedx-gradle-plugin" version="3.6.1">
+         <artifact name="cyclonedx-gradle-plugin-3.6.1.jar">
+            <sha256 value="839b97475c44044891253e72f3645dc3672e692a825fd59be109bce4b652a330" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+         <artifact name="cyclonedx-gradle-plugin-3.6.1.module">
+            <sha256 value="2cf01c6e6fd963e423605c588b39b518126a795072963fb9674de2dead6155fc" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
       <component group="org.cyclonedx.bom" name="org.cyclonedx.bom.gradle.plugin" version="3.2.4">
          <artifact name="org.cyclonedx.bom.gradle.plugin-3.2.4.pom">
             <sha256 value="9a8e381d2369288b6c3198b3062e8099229abddafd0a49beb631fd999ea07b9a" origin="Generated by Gradle" reason="Artifact is not signed"/>
@@ -1953,6 +2058,11 @@
       <component group="org.cyclonedx.bom" name="org.cyclonedx.bom.gradle.plugin" version="3.3.0">
          <artifact name="org.cyclonedx.bom.gradle.plugin-3.3.0.pom">
             <sha256 value="f59df2c670269e7f5e3d9b2b539b9f435db5e88a2d545ab4811f2217d2cc5c68" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
+      <component group="org.cyclonedx.bom" name="org.cyclonedx.bom.gradle.plugin" version="3.6.1">
+         <artifact name="org.cyclonedx.bom.gradle.plugin-3.6.1.pom">
+            <sha256 value="54575738fb42142af7bd7b9345f209be6d5a16a5b3fb21fea243f50a0baeb315" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
       <component group="org.dom4j" name="dom4j" version="2.2.0">
@@ -1982,6 +2092,11 @@
       <component group="org.eclipse.ee4j" name="project" version="1.0.9">
          <artifact name="project-1.0.9.pom">
             <sha256 value="825379934a1cf29249f349f2d18adaf79a7b2cb2dbe231518974e1ee70941c17" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.eclipse.jetty" name="jetty-bom" version="12.1.13">
+         <artifact name="jetty-bom-12.1.13.pom">
+            <pgp value="716EE302674CDBB2E660E1B44DB5EA09F2E3C800"/>
          </artifact>
       </component>
       <component group="org.eclipse.packager" name="packager" version="0.21.0">
@@ -2610,6 +2725,11 @@
             <sha256 value="1c252136a25f57464b62bf36f6bdcd1440080de2e48e0f0c6b5ed8a2fc65314f" origin="Generated by Gradle" reason="Artifact is not signed"/>
          </artifact>
       </component>
+      <component group="org.owasp.dependencycheck" name="org.owasp.dependencycheck.gradle.plugin" version="13.1.0">
+         <artifact name="org.owasp.dependencycheck.gradle.plugin-13.1.0.pom">
+            <sha256 value="a6ef44efc6b0d2a058e718a9292156d3094affc006e46b302011fa8f926d65c1" origin="Generated by Gradle" reason="Artifact is not signed"/>
+         </artifact>
+      </component>
       <component group="org.semver4j" name="semver4j" version="5.8.0">
          <artifact name="semver4j-5.8.0.jar">
             <sha256 value="ca4055d354c9ad37bcb03b932a4bb8288166ec069c75d8ceaff14f8c76197fe6" origin="Generated by Gradle"/>
@@ -2787,6 +2907,14 @@
             <sha256 value="fa35299b0d0c47313d70364a75d20b9ac3a887443c632c7ecf50ba7df8871be5" origin="Generated by Gradle"/>
          </artifact>
       </component>
+      <component group="org.webjars.npm" name="jquery" version="3.7.1">
+         <artifact name="jquery-3.7.1.jar">
+            <sha256 value="1823f6d4c01080e40ecdab23e4c58e159cc7a7a5c4a43556c1d7f1855515f68a" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+         <artifact name="jquery-3.7.1.pom">
+            <sha256 value="37f2bdc6120da1de2cf9f359beb040b299cffb672d698ad95a4bd7f781fdbe29" origin="Generated by Gradle" reason="A key couldn't be downloaded"/>
+         </artifact>
+      </component>
       <component group="org.xerial" name="sqlite-jdbc" version="3.27.2.1">
          <artifact name="sqlite-jdbc-3.27.2.1.jar">
             <sha256 value="4b10a838b9cd1fd6ed4b594966c7c7b0d15c2d4c5c9aba98cd28ec8602eb692d" origin="Maven Central" reason="Legacy signer key is unavailable; checksum reviewed against a direct Maven Central download"/>
@@ -2806,6 +2934,11 @@
       <component group="org.xerial" name="sqlite-jdbc" version="3.53.2.1">
          <artifact name="sqlite-jdbc-3.53.2.1.pom">
             <sha256 value="27d040cf1420e76dc5b2ce0f8b383bae29e3a4e6f032344e9eb06d731b41278e" origin="Generated by Gradle"/>
+         </artifact>
+      </component>
+      <component group="org.xerial" name="sqlite-jdbc" version="3.55.0.0">
+         <artifact name="sqlite-jdbc-3.55.0.0.pom">
+            <sha256 value="be006684bf34dbdab034c7b4cbe24018e9ac5d605eb2869bdeb33533e48106f1" origin="Generated by Gradle"/>
          </artifact>
       </component>
       <component group="org.xmlresolver" name="xmlresolver" version="5.3.3">

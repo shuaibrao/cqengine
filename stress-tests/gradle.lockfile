@@ -13,5 +13,5 @@ org.antlr:antlr4-runtime:4.13.2=compileClasspath,runtimeClasspath,testCompileCla
 org.javassist:javassist:3.32.0-GA=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
 org.objenesis:objenesis:3.4=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
 org.openjdk.jcstress:jcstress-core:0.16=annotationProcessor,compileClasspath,runtimeClasspath,testRuntimeClasspath
-org.xerial:sqlite-jdbc:3.53.2.1=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
+org.xerial:sqlite-jdbc:3.55.0.0=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
 empty=testAnnotationProcessor

@@ -2221,11 +2221,11 @@ abstract class GenerateDeterministicReleaseEvidence : DefaultTask() {
     }
 
     private fun validateSbom(jsonFile: File, xmlFile: File) {
-        val jsonErrors = JsonParser().validate(jsonFile)
+        val jsonErrors = JsonParser().validate(jsonFile, Version.VERSION_16)
         if (jsonErrors.isNotEmpty()) {
             throw GradleException("Deterministic CycloneDX JSON is invalid: $jsonErrors")
         }
-        val xmlErrors = XmlParser().validate(xmlFile)
+        val xmlErrors = XmlParser().validate(xmlFile, Version.VERSION_16)
         if (xmlErrors.isNotEmpty()) {
             throw GradleException("Deterministic CycloneDX XML is invalid: $xmlErrors")
         }
@@ -2557,8 +2557,8 @@ abstract class VerifyStagedReleaseEvidence : DefaultTask() {
         distribution: String,
         embedded: Boolean,
     ) {
-        val jsonErrors = JsonParser().validate(jsonFile)
-        val xmlErrors = XmlParser().validate(xmlFile)
+        val jsonErrors = JsonParser().validate(jsonFile, Version.VERSION_16)
+        val xmlErrors = XmlParser().validate(xmlFile, Version.VERSION_16)
         if (jsonErrors.isNotEmpty() || xmlErrors.isNotEmpty()) {
             throw GradleException("Invalid deterministic SBOMs: JSON=$jsonErrors, XML=$xmlErrors")
         }
@@ -4502,7 +4502,7 @@ abstract class VerifyLocalPublication : DefaultTask() {
             PomDependency("com.googlecode.concurrent-trees", "concurrent-trees", "2.6.1", "compile"),
             PomDependency("org.javassist", "javassist", "3.32.0-GA", "compile"),
             PomDependency("com.esotericsoftware", "kryo", "5.6.2", "compile"),
-            PomDependency("org.xerial", "sqlite-jdbc", "3.53.2.1", "compile"),
+            PomDependency("org.xerial", "sqlite-jdbc", "3.55.0.0", "compile"),
         )
         private val EXPECTED_THIN_MANIFEST_ATTRIBUTES = setOf(
             "Manifest-Version",
@@ -4765,7 +4765,7 @@ abstract class OsvScan @Inject constructor(private val execOperations: ExecOpera
         }
         val sbom = sbomFile.get().asFile
         val parser = JsonParser()
-        val validationErrors = parser.validate(sbom)
+        val validationErrors = parser.validate(sbom, Version.VERSION_16)
         if (validationErrors.isNotEmpty()) {
             throw GradleException("Runtime SBOM failed CycloneDX validation: $validationErrors")
         }
@@ -5924,20 +5924,20 @@ configure<DependencyCheckExtension> {
 tasks.named("dependencyCheckAnalyze") {
     dependsOn(verifyNvdApiKey)
     outputs.upToDateWhen { false }
-    notCompatibleWithConfigurationCache("Dependency-Check 12.2.2 does not support Gradle's configuration cache")
+    notCompatibleWithConfigurationCache("Dependency-Check 13.1.0 does not support Gradle's configuration cache")
 }
 
 tasks.named("generateLicenseReport") {
-    notCompatibleWithConfigurationCache("Gradle License Report 3.1.4 does not support the configuration cache")
+    notCompatibleWithConfigurationCache("Gradle License Report 3.1.6 does not support the configuration cache")
 }
 
 tasks.named("checkLicensePreparation") {
-    notCompatibleWithConfigurationCache("Gradle License Report 3.1.4 does not support the configuration cache")
+    notCompatibleWithConfigurationCache("Gradle License Report 3.1.6 does not support the configuration cache")
 }
 
 tasks.named("checkLicense") {
     mustRunAfter("generateLicenseReport")
-    notCompatibleWithConfigurationCache("Gradle License Report 3.1.4 does not support the configuration cache")
+    notCompatibleWithConfigurationCache("Gradle License Report 3.1.6 does not support the configuration cache")
 }
 
 data class OsvScannerAsset(val name: String, val size: Long, val sha256: String)
@@ -5950,14 +5950,14 @@ val expectedRuntimeCoordinates = listOf(
     "org.antlr:antlr4-runtime:4.13.2",
     "org.javassist:javassist:3.32.0-GA",
     "org.objenesis:objenesis:3.4",
-    "org.xerial:sqlite-jdbc:3.53.2.1",
+    "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedDirectRuntimeDependencyCoordinates = listOf(
     "com.esotericsoftware:kryo:5.6.2",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
     "org.javassist:javassist:3.32.0-GA",
-    "org.xerial:sqlite-jdbc:3.53.2.1",
+    "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedRuntimeDependencyEdges = listOf(
     "com.esotericsoftware:kryo:5.6.2 -> com.esotericsoftware:minlog:1.3.1",
@@ -5973,7 +5973,7 @@ val expectedRuntimeArtifactNameByCoordinate = linkedMapOf(
     "org.antlr:antlr4-runtime:4.13.2" to "antlr4-runtime-4.13.2.jar",
     "org.javassist:javassist:3.32.0-GA" to "javassist-3.32.0-GA.jar",
     "org.objenesis:objenesis:3.4" to "objenesis-3.4.jar",
-    "org.xerial:sqlite-jdbc:3.53.2.1" to "sqlite-jdbc-3.53.2.1.jar",
+    "org.xerial:sqlite-jdbc:3.55.0.0" to "sqlite-jdbc-3.55.0.0.jar",
 )
 val expectedDependencyCheckArtifactNames = expectedRuntimeArtifactNameByCoordinate.values.toList()
 val expectedRuntimeLicenseIdsByCoordinate = linkedMapOf(
@@ -5984,7 +5984,7 @@ val expectedRuntimeLicenseIdsByCoordinate = linkedMapOf(
     "org.antlr:antlr4-runtime:4.13.2" to "BSD-3-Clause",
     "org.javassist:javassist:3.32.0-GA" to "Apache-2.0,LGPL-2.1-only,MPL-1.1",
     "org.objenesis:objenesis:3.4" to "Apache-2.0",
-    "org.xerial:sqlite-jdbc:3.53.2.1" to "Apache-2.0",
+    "org.xerial:sqlite-jdbc:3.55.0.0" to "Apache-2.0",
 )
 
 val osvScannerVersion = "2.3.8"
