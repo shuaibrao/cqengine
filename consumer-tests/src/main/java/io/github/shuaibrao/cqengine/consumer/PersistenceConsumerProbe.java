@@ -110,8 +110,8 @@ public final class PersistenceConsumerProbe {
                 sqliteClassLoader,
                 "org.sqlite.SQLiteJDBCLoader",
                 "getVersion");
-        ConsumerAssertions.require("3.53.2.1".equals(driverVersion),
-                "Expected sqlite-jdbc 3.53.2.1, found " + driverVersion);
+        ConsumerAssertions.require("3.55.0.0".equals(driverVersion),
+                "Expected sqlite-jdbc 3.55.0.0, found " + driverVersion);
 
         List<URL> nativeResources = new ArrayList<URL>();
         Enumeration<URL> resourceEnumeration = sqliteClassLoader.getResources(nativeResource);
@@ -133,8 +133,8 @@ public final class PersistenceConsumerProbe {
                 version = result.getString(1);
                 ConsumerAssertions.require(!result.next(), "SQLite version query returned more than one row");
             }
-            ConsumerAssertions.require("3.53.2".equals(version),
-                    "Expected SQLite 3.53.2, found " + version);
+            ConsumerAssertions.require("3.55.0".equals(version),
+                    "Expected SQLite 3.55.0, found " + version);
 
             try (java.sql.ResultSet result = statement.executeQuery("pragma integrity_check")) {
                 ConsumerAssertions.require(result.next(), "SQLite integrity check returned no row");

@@ -18,7 +18,7 @@ Each graph runs four probes:
 
 - core query, `ResultSet` close, CQN parser, explicit typed lambda attribute, Javassist generation and Kryo trusted plus
   registered-types round trips on Java 21 and Java 25; and
-- JDBC service loading, current-platform native extraction and byte verification, SQLite 3.53.2 integrity and compile
+- JDBC service loading, current-platform native extraction and byte verification, SQLite 3.55.0 integrity and compile
   options, disk create/close/reopen and off-heap persistence on Java 21 and Java 25.
 
 No process receives `--add-opens`. Java 25 classpath persistence receives

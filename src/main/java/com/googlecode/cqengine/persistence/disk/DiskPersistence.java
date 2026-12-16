@@ -35,6 +35,7 @@ import org.sqlite.SQLiteDataSource;
 
 import java.io.Closeable;
 import java.io.File;
+import java.nio.file.Files;
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Properties;
@@ -101,7 +102,7 @@ public class DiskPersistence<O, A extends Comparable<A>> implements SQLitePersis
     /** SQLite connection property which bounds waits for conflicting database locks. */
     public static final String BUSY_TIMEOUT_PROPERTY = "busy_timeout";
 
-    /** Explicit library default, matching sqlite-jdbc 3.53.2.1. */
+    /** Explicit library default, matching sqlite-jdbc 3.55.0.0. */
     public static final int DEFAULT_BUSY_TIMEOUT_MILLIS = 3000;
 
     final SimpleAttribute<O, A> primaryKeyAttribute;
@@ -385,7 +386,7 @@ public class DiskPersistence<O, A extends Comparable<A>> implements SQLitePersis
     public static File createTempFile() {
         File tempFile;
         try {
-            tempFile = File.createTempFile("cqengine_", ".db");
+            tempFile = Files.createTempFile("cqengine_", ".db").toFile();
         }
         catch (Exception e) {
             throw new IllegalStateException("Failed to create temp file for CQEngine disk persistence", e);
