@@ -5943,7 +5943,7 @@ tasks.named("checkLicense") {
 data class OsvScannerAsset(val name: String, val size: Long, val sha256: String)
 
 val expectedRuntimeCoordinates = listOf(
-    "com.esotericsoftware:kryo:5.6.2",
+    "com.esotericsoftware:kryo:5.7.1",
     "com.esotericsoftware:minlog:1.3.1",
     "com.esotericsoftware:reflectasm:1.11.9",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
@@ -5953,20 +5953,20 @@ val expectedRuntimeCoordinates = listOf(
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedDirectRuntimeDependencyCoordinates = listOf(
-    "com.esotericsoftware:kryo:5.6.2",
+    "com.esotericsoftware:kryo:5.7.1",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
     "org.javassist:javassist:3.32.0-GA",
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedRuntimeDependencyEdges = listOf(
-    "com.esotericsoftware:kryo:5.6.2 -> com.esotericsoftware:minlog:1.3.1",
-    "com.esotericsoftware:kryo:5.6.2 -> com.esotericsoftware:reflectasm:1.11.9",
-    "com.esotericsoftware:kryo:5.6.2 -> org.objenesis:objenesis:3.4",
+    "com.esotericsoftware:kryo:5.7.1 -> com.esotericsoftware:minlog:1.3.1",
+    "com.esotericsoftware:kryo:5.7.1 -> com.esotericsoftware:reflectasm:1.11.9",
+    "com.esotericsoftware:kryo:5.7.1 -> org.objenesis:objenesis:3.4",
 )
 
 val expectedRuntimeArtifactNameByCoordinate = linkedMapOf(
-    "com.esotericsoftware:kryo:5.6.2" to "kryo-5.6.2.jar",
+    "com.esotericsoftware:kryo:5.7.1" to "kryo-5.7.1.jar",
     "com.esotericsoftware:minlog:1.3.1" to "minlog-1.3.1.jar",
     "com.esotericsoftware:reflectasm:1.11.9" to "reflectasm-1.11.9.jar",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "concurrent-trees-2.6.1.jar",
@@ -5977,7 +5977,7 @@ val expectedRuntimeArtifactNameByCoordinate = linkedMapOf(
 )
 val expectedDependencyCheckArtifactNames = expectedRuntimeArtifactNameByCoordinate.values.toList()
 val expectedRuntimeLicenseIdsByCoordinate = linkedMapOf(
-    "com.esotericsoftware:kryo:5.6.2" to "BSD-3-Clause",
+    "com.esotericsoftware:kryo:5.7.1" to "BSD-3-Clause",
     "com.esotericsoftware:minlog:1.3.1" to "BSD-3-Clause",
     "com.esotericsoftware:reflectasm:1.11.9" to "BSD-3-Clause",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "Apache-2.0",
