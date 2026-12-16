@@ -4500,7 +4500,7 @@ abstract class VerifyLocalPublication : DefaultTask() {
         private val EXPECTED_DEPENDENCIES = listOf(
             PomDependency("org.antlr", "antlr4-runtime", "4.13.2", "compile"),
             PomDependency("com.googlecode.concurrent-trees", "concurrent-trees", "2.6.1", "compile"),
-            PomDependency("org.javassist", "javassist", "3.32.0-GA", "compile"),
+            PomDependency("org.javassist", "javassist", "3.33.0-GA", "compile"),
             PomDependency("com.esotericsoftware", "kryo", "5.7.1", "compile"),
             PomDependency("org.xerial", "sqlite-jdbc", "3.55.0.0", "compile"),
         )
@@ -4989,6 +4989,10 @@ dependencies {
         testImplementation(libs.objenesis) {
             because("Kryo, EqualsVerifier and Mockito require one converged Objenesis version in tests")
         }
+        "spotbugs"("org.apache.commons:commons-lang3") {
+            version { strictly("3.21.0") }
+            because("SpotBugs 4.10.5 and its commons-text/bcel transitives require one converged commons-lang3 version")
+        }
     }
 }
 
@@ -5134,7 +5138,7 @@ spotbugs {
 }
 
 tasks.withType<SpotBugsTask>().configureEach {
-    notCompatibleWithConfigurationCache("SpotBugs 4.10.2 task state is not serializable")
+    notCompatibleWithConfigurationCache("SpotBugs 4.10.5 task state is not serializable")
     outputs.doNotCacheIf("SpotBugs reports contain absolute analyzed-class paths") { true }
     reports.create("xml") {
         required.set(true)
@@ -5948,7 +5952,7 @@ val expectedRuntimeCoordinates = listOf(
     "com.esotericsoftware:reflectasm:1.11.9",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
-    "org.javassist:javassist:3.32.0-GA",
+    "org.javassist:javassist:3.33.0-GA",
     "org.objenesis:objenesis:3.6",
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
@@ -5956,7 +5960,7 @@ val expectedDirectRuntimeDependencyCoordinates = listOf(
     "com.esotericsoftware:kryo:5.7.1",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1",
     "org.antlr:antlr4-runtime:4.13.2",
-    "org.javassist:javassist:3.32.0-GA",
+    "org.javassist:javassist:3.33.0-GA",
     "org.xerial:sqlite-jdbc:3.55.0.0",
 )
 val expectedRuntimeDependencyEdges = listOf(
@@ -5971,7 +5975,7 @@ val expectedRuntimeArtifactNameByCoordinate = linkedMapOf(
     "com.esotericsoftware:reflectasm:1.11.9" to "reflectasm-1.11.9.jar",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "concurrent-trees-2.6.1.jar",
     "org.antlr:antlr4-runtime:4.13.2" to "antlr4-runtime-4.13.2.jar",
-    "org.javassist:javassist:3.32.0-GA" to "javassist-3.32.0-GA.jar",
+    "org.javassist:javassist:3.33.0-GA" to "javassist-3.33.0-GA.jar",
     "org.objenesis:objenesis:3.6" to "objenesis-3.6.jar",
     "org.xerial:sqlite-jdbc:3.55.0.0" to "sqlite-jdbc-3.55.0.0.jar",
 )
@@ -5982,7 +5986,7 @@ val expectedRuntimeLicenseIdsByCoordinate = linkedMapOf(
     "com.esotericsoftware:reflectasm:1.11.9" to "BSD-3-Clause",
     "com.googlecode.concurrent-trees:concurrent-trees:2.6.1" to "Apache-2.0",
     "org.antlr:antlr4-runtime:4.13.2" to "BSD-3-Clause",
-    "org.javassist:javassist:3.32.0-GA" to "Apache-2.0,LGPL-2.1-only,MPL-1.1",
+    "org.javassist:javassist:3.33.0-GA" to "Apache-2.0,LGPL-2.1-only,MPL-1.1",
     "org.objenesis:objenesis:3.6" to "Apache-2.0",
     "org.xerial:sqlite-jdbc:3.55.0.0" to "Apache-2.0",
 )

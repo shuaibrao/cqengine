@@ -42,7 +42,7 @@ sessions before any raw benchmark lane runs. `jmhJava21`, `jmhJava25` and the in
 release evidence by itself. The wrapper-only aggregate validates exactly 104 results per JDK and 208 overall:
 
 Before any measured fork, `jmhLaneSelectionPreflight` lists the generated runner and checks the exact method set
-selected by all 16 JMH tasks. It rejects multiple include/exclude entries because JMH Gradle plugin 0.7.3 serializes
+selected by all 16 JMH tasks. It rejects multiple include/exclude entries because JMH Gradle plugin 0.7.4 serializes
 such lists as one comma-containing regex, as well as empty, overly broad, missing and newly uncontracted selections.
 `jmhLaneSelectionRegression` exercises those fail-closed cases through the same selector logic on every preflight.
 The wrapper runs this preflight once before the expensive qualification graph and `releaseCheck` reruns it after
@@ -164,7 +164,7 @@ memory-model race testing. Do not present process-RSS snapshots or ordinary timi
 
 The build pins JMH 1.37, whose `org.openjdk.jmh.util.Utils` still uses
 `sun.misc.Unsafe.objectFieldOffset`. Measured Java 25 forks receive the explicit
-`--sun-misc-unsafe-memory-access=allow` transition policy. JMH Gradle plugin 0.7.3 does not expose separate JVM
+`--sun-misc-unsafe-memory-access=allow` transition policy. JMH Gradle plugin 0.7.4 does not expose separate JVM
 arguments for its launcher process, so that launcher still emits the JDK's terminal-deprecation warning before the
 flagged forks begin. This known build-tool warning does not originate in CQEngine code and does not affect published
 metadata, library artifacts or consumer JVMs. Remove the exception and warning when an approved JMH/plugin release no

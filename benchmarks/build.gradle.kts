@@ -184,13 +184,13 @@ private object JmhLaneSelectionSupport {
         if (includeCount != 1) {
             throw GradleException(
                 "$taskName must have exactly one include regex: " +
-                    "JMH Gradle plugin 0.7.3 joins multiple entries with a literal comma",
+                    "JMH Gradle plugin 0.7.4 joins multiple entries with a literal comma",
             )
         }
         if (excludeCount !in 0..1) {
             throw GradleException(
                 "$taskName may have at most one exclude regex: " +
-                    "JMH Gradle plugin 0.7.3 joins multiple entries with a literal comma",
+                    "JMH Gradle plugin 0.7.4 joins multiple entries with a literal comma",
             )
         }
         requireValidRegexText(includePattern, taskName, "include")
