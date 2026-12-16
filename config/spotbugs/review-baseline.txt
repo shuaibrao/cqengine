@@ -2,6 +2,10 @@
 # Format: type|priority|class|method|methodDescriptor|field|fieldDescriptor|count
 # Every change requires review against documentation/StaticAnalysis.md.
 AT_STALE_THREAD_WRITE_OF_PRIMITIVE|2|com.googlecode.cqengine.ConcurrentIndexedCollection$1|hasNext|()Z|autoClosed|Z|1
+AT_STALE_THREAD_WRITE_OF_PRIMITIVE|2|com.googlecode.cqengine.engine.CollectionQueryEngine$7$1|next|()Lcom/googlecode/cqengine/resultset/ResultSet;|needToProcessComparativeQueries|Z|1
+AT_STALE_THREAD_WRITE_OF_PRIMITIVE|2|com.googlecode.cqengine.engine.CollectionQueryEngine$7$1|next|()Lcom/googlecode/cqengine/resultset/ResultSet;|needToProcessSimpleQueries|Z|1
+AT_STALE_THREAD_WRITE_OF_PRIMITIVE|2|com.googlecode.cqengine.engine.CollectionQueryEngine$9$1|next|()Lcom/googlecode/cqengine/resultset/ResultSet;|needToProcessComparativeQueries|Z|1
+AT_STALE_THREAD_WRITE_OF_PRIMITIVE|2|com.googlecode.cqengine.engine.CollectionQueryEngine$9$1|next|()Lcom/googlecode/cqengine/resultset/ResultSet;|needToProcessSimpleQueries|Z|1
 BC_UNCONFIRMED_CAST_OF_RETURN_VALUE|3|com.googlecode.cqengine.index.sqlite.SQLiteBusyException|getSQLiteException|()Lorg/sqlite/SQLiteException;|||1
 BC_UNCONFIRMED_CAST|2|com.googlecode.cqengine.query.parser.cqn.grammar.CQNGrammarParser|sempred|(Lorg/antlr/v4/runtime/RuleContext;II)Z|||1
 BC_UNCONFIRMED_CAST|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGrammarParser|sempred|(Lorg/antlr/v4/runtime/RuleContext;II)Z|||1
@@ -149,7 +153,17 @@ IAOM_DO_NOT_INCREASE_METHOD_ACCESSIBILITY|3|com.googlecode.cqengine.index.naviga
 IAOM_DO_NOT_INCREASE_METHOD_ACCESSIBILITY|3|com.googlecode.cqengine.index.navigable.NavigableIndex$4|perform|()Ljava/lang/Iterable;|||1
 IAOM_DO_NOT_INCREASE_METHOD_ACCESSIBILITY|3|com.googlecode.cqengine.index.navigable.NavigableIndex|getCountOfDistinctKeys|(Lcom/googlecode/cqengine/query/option/QueryOptions;)Ljava/lang/Integer;|||1
 IAOM_DO_NOT_INCREASE_METHOD_ACCESSIBILITY|3|com.googlecode.cqengine.query.simple.StringIsPrefixOf|calcHashCode|()I|||1
-MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.ConcurrentIndexedCollection|<init>|(Lcom/googlecode/cqengine/persistence/Persistence;)V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.ConcurrentIndexedCollection|<init>|(Lcom/googlecode/cqengine/persistence/Persistence;)V|||2
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.codegen.AttributeBytecodeGenerator$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.codegen.AttributeSourceGenerator$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.hash.HashIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.navigable.NavigableIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.radix.RadixTreeIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.radixinverted.InvertedRadixTreeIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.radixreversed.ReversedRadixTreeIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.sqlite.SQLiteIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.suffix.SuffixTreeIndex$1|<init>|()V|||1
+MC_OVERRIDABLE_METHOD_CALL_IN_CONSTRUCTOR|3|com.googlecode.cqengine.index.unique.UniqueIndex$1|<init>|()V|||1
 MS_FINAL_PKGPROTECT|2|com.googlecode.cqengine.query.parser.cqn.grammar.CQNGrammarLexer|||channelNames|[Ljava/lang/String;|1
 MS_FINAL_PKGPROTECT|2|com.googlecode.cqengine.query.parser.cqn.grammar.CQNGrammarLexer|||modeNames|[Ljava/lang/String;|1
 MS_FINAL_PKGPROTECT|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGrammarLexer|||channelNames|[Ljava/lang/String;|1
@@ -303,7 +317,6 @@ SF_SWITCH_NO_DEFAULT|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGramm
 SF_SWITCH_NO_DEFAULT|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGrammarParser|update_stmt_limited|()Lcom/googlecode/cqengine/query/parser/sql/grammar/SQLGrammarParser$Update_stmt_limitedContext;|||1
 SF_SWITCH_NO_DEFAULT|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGrammarParser|update_stmt|()Lcom/googlecode/cqengine/query/parser/sql/grammar/SQLGrammarParser$Update_stmtContext;|||1
 SF_SWITCH_NO_DEFAULT|2|com.googlecode.cqengine.query.parser.sql.grammar.SQLGrammarParser|with_clause|()Lcom/googlecode/cqengine/query/parser/sql/grammar/SQLGrammarParser$With_clauseContext;|||1
-SING_SINGLETON_HAS_NONPRIVATE_CONSTRUCTOR|2|com.googlecode.cqengine.query.parser.common.ParserLimits|<init>|(III)V|||1
 SQL_INJECTION_JDBC|2|com.googlecode.cqengine.index.sqlite.support.DBQueries|bulkAdd|(Ljava/lang/Iterable;Ljava/lang/String;Ljava/sql/Connection;)I|||1
 SQL_INJECTION_JDBC|2|com.googlecode.cqengine.index.sqlite.support.DBQueries|bulkRemove|(Ljava/lang/Iterable;Ljava/lang/String;Ljava/sql/Connection;)I|||1
 SQL_INJECTION_JDBC|2|com.googlecode.cqengine.index.sqlite.support.DBQueries|clearIndexTable|(Ljava/lang/String;Ljava/sql/Connection;)V|||1

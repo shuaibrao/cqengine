@@ -17,8 +17,10 @@ updates:
     groups:
       gradle-plugins:
         patterns:
+          - "biz.aQute.bnd*"
           - "com.github.spotbugs*"
           - "com.github.jk1.dependency-license-report*"
+          - "me.champeau.jmh*"
           - "org.cyclonedx.bom*"
           - "org.owasp.dependencycheck*"
   - package-ecosystem: github-actions

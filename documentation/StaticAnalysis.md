@@ -1,6 +1,6 @@
 # Static analysis
 
-CQEngine uses SpotBugs 4.10.2 with FindSecBugs 1.14.0 at maximum analysis effort. Static analysis has two independent
+CQEngine uses SpotBugs 4.10.5 with FindSecBugs 1.14.0 at maximum analysis effort. Static analysis has two independent
 contracts: a production gate for high-confidence findings and a complete reviewed inventory for findings at every
 confidence level.
 
@@ -29,7 +29,7 @@ The machine-readable summary is `build/reports/spotbugs/main-inventory.txt`; XML
 SpotBugs tasks deliberately opt out of Gradle's build cache because their XML and HTML reports record absolute
 analyzed-class paths. Compilation remains cacheable, but each worktree produces its own analysis reports so a report
 created in another checkout cannot satisfy the exact class-inventory gate. The tasks also opt out of the configuration
-cache because SpotBugs 4.10.2 task state is not serializable.
+cache because SpotBugs 4.10.5 task state is not serializable.
 
 ## Complete reviewed inventory
 
@@ -43,8 +43,8 @@ Run:
 complete class coverage, plugin presence and error-free analysis, then compares every finding with
 `config/spotbugs/review-baseline.txt`.
 
-The committed inventory currently covers all 698 production classes and exactly 418 findings: 6 HIGH, 266 NORMAL and
-146 LOW. The six HIGH entries are the precise API-compatibility exceptions described above, so the production gate
+The committed inventory currently covers all 699 production classes and exactly 434 findings: 6 HIGH, 270 NORMAL and
+158 LOW. The six HIGH entries are the precise API-compatibility exceptions described above, so the production gate
 contains no unreviewed HIGH finding. The remaining inventory is not represented as a clean scan or as a list of
 suppressed defects.
 

@@ -1,24 +1,24 @@
 [versions]
 antlr = "4.13.2"
-bnd = "7.3.0"
-byteBuddy = { strictly = "1.18.5" }
+bnd = "7.5.0"
+byteBuddy = { strictly = "1.18.17" }
 concurrentTrees = "2.6.1"
 cyclonedx = "3.6.1"
 dependencyCheck = "13.1.0"
 equalsverifier = "4.5.2"
 findsecbugs = "1.14.0"
-jacoco = "0.8.15"
-japicmp = "0.26.1"
-javassist = "3.32.0-GA"
+jacoco = "0.8.16"
+japicmp = "0.28.0"
+javassist = "3.33.0-GA"
 jcstress = "0.16"
 jmh = "1.37"
-jmhPlugin = "0.7.3"
-junitPlatform = "6.1.2"
+jmhPlugin = "0.7.4"
+junitPlatform = "6.1.3"
 kryo = "5.7.1"
 licenseReport = "3.1.6"
-mockito = "5.23.0"
+mockito = "5.25.0"
 objenesis = { strictly = "3.6" }
-spotbugs = "4.10.2"
+spotbugs = "4.10.5"
 spotbugsPlugin = "6.5.15"
 sqlite = "3.55.0.0"
 
