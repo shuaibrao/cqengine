@@ -106,7 +106,7 @@ capabilities and should ban `com.googlecode.cqengine:cqengine` with the Enforcer
 
 ## Persistence format compatibility
 
-CQEngine uses Kryo 5.6.2 with reference tracking enabled. `TRUSTED_STORE_COMPATIBILITY`, the default deserialization
+CQEngine uses Kryo 5.7.1 with reference tracking enabled. `TRUSTED_STORE_COMPATIBILITY`, the default deserialization
 mode, reads the supported historical raw Kryo format and requires the database, backups and restore path to be
 trusted. `REGISTERED_TYPES` requires an explicit application-type allowlist and writes the CQEngine version-1
 envelope. Registered-mode bytes are not accepted by historical CQEngine releases, and registered mode never falls
